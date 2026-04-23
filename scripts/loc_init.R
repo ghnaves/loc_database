@@ -1,0 +1,6 @@
+# install.packages("~/projects/bibutils_0.1.0.tar.gz", repos = NULL, type = "source")
+source('R/loc_db_config.R')
+source('R/loc_db_connection.R')
+source('R/loc_db_create.R')
+source('R/loc_db_load.R')
+source('R/loc_db_queries.R')
