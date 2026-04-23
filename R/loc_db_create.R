@@ -187,7 +187,7 @@ loc_db_create_views <- function(db, verbose = FALSE) {
   
   DBI::dbExecute(
     db,
-    "CREATE VIEW map_locations AS
+    "CREATE VIEW maps_locations AS
     SELECT
     l.location_id,
     

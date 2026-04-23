@@ -1,4 +1,5 @@
 # install.packages("~/projects/bibutils_0.1.0.tar.gz", repos = NULL, type = "source")
+library('dplyr')
 source('R/loc_db_config.R')
 source('R/loc_db_connection.R')
 source('R/loc_db_create.R')
